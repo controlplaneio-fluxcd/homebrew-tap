@@ -5,20 +5,20 @@
 class FluxOperatorMcp < Formula
   desc "Flux MCP Server"
   homepage "https://fluxcd.control-plane.io/mcp/"
-  version "0.64.1"
+  version "0.65.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator-mcp_0.64.1_darwin_amd64.tar.gz"
-      sha256 "dfaf34d89edba17d9cbb470409a7bb0abc51ca39920e4860bd52cb555e52fcf5"
+      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator-mcp_0.65.0_darwin_amd64.tar.gz"
+      sha256 "fc428430f5ada051ad4c447d8e5f72653c83c36cbb81e9cdf2ae15c2f724b77b"
 
       def install
         bin.install "flux-operator-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator-mcp_0.64.1_darwin_arm64.tar.gz"
-      sha256 "21844523e8bf85498c2e8d3d272f34ecd0a545cb9bc7e29f88a8442084fcb056"
+      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator-mcp_0.65.0_darwin_arm64.tar.gz"
+      sha256 "c888f5eaa412e380261139b2be428d0ec8a7cc3c3dafa2db2181b70c2fba7800"
 
       def install
         bin.install "flux-operator-mcp"
@@ -29,8 +29,8 @@ class FluxOperatorMcp < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator-mcp_0.64.1_linux_amd64.tar.gz"
-        sha256 "4fa731195ffd3ef801d326f16113916a38ed32b870c423a0edb4b2ff28f1d7ec"
+        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator-mcp_0.65.0_linux_amd64.tar.gz"
+        sha256 "ca8162e3481f00c7245cd9b50e82c251e08bcca7af1f99de249237b126861ce0"
 
         def install
           bin.install "flux-operator-mcp"
@@ -39,8 +39,8 @@ class FluxOperatorMcp < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator-mcp_0.64.1_linux_arm64.tar.gz"
-        sha256 "d8dee046b6f2bf323405f2bf59cd33e5a320274d40b7af1a0a8bd3243038f1db"
+        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator-mcp_0.65.0_linux_arm64.tar.gz"
+        sha256 "64a54a506f552fa60d1d54b68512915cb1c93b4c28114488707dbdeac08840c4"
 
         def install
           bin.install "flux-operator-mcp"
