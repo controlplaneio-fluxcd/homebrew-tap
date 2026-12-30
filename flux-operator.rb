@@ -5,20 +5,20 @@
 class FluxOperator < Formula
   desc "Flux Operator CLI"
   homepage "https://fluxcd.control-plane.io/operator/cli"
-  version "0.65.0"
+  version "0.66.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_darwin_amd64.tar.gz"
-      sha256 "c04913fb51cabd05200d5959d553ec8ba7c8fbc32d61244e4028ce6881620e83"
+      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.66.0/flux-operator_0.66.0_darwin_amd64.tar.gz"
+      sha256 "6ceabe0857f98a711beaef82216047b1e16911f1623020095a4a17cd390b93e1"
 
       def install
         bin.install "flux-operator"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_darwin_arm64.tar.gz"
-      sha256 "8fa11434e2a2fc6c7a796126dc63bc3fc40e9c6c7ce784996a6fbab6dd1e291f"
+      url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.66.0/flux-operator_0.66.0_darwin_arm64.tar.gz"
+      sha256 "127b9b7defa1e7ae7d51722416695f79def84775f4638c45147a055673616bcb"
 
       def install
         bin.install "flux-operator"
@@ -29,8 +29,8 @@ class FluxOperator < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_linux_amd64.tar.gz"
-        sha256 "c80fbf938cb8e107b397805d5d2407ad2eb64250c5e9a6c5343f99d2a79be2a2"
+        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.66.0/flux-operator_0.66.0_linux_amd64.tar.gz"
+        sha256 "8657f7efa18ac6622f9917ab3aa753f03fb879b51987c72dc9489f730c732930"
 
         def install
           bin.install "flux-operator"
@@ -39,8 +39,8 @@ class FluxOperator < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_linux_arm64.tar.gz"
-        sha256 "f112ee1a96e735a492b39f82b7084e4c1146f601dece3919e3c283bd0af190b7"
+        url "https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.66.0/flux-operator_0.66.0_linux_arm64.tar.gz"
+        sha256 "d00e79647cdbb7e7f296d9ddc0a8cdf2e76faffdd6709f0d6656771b091ca303"
 
         def install
           bin.install "flux-operator"
